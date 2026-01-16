@@ -1,0 +1,20 @@
+# Python Dependencies for Neural Decoding Project
+# USC EE675 Final Project - Fall 2025
+# Author: Vidya Sagar Venna
+
+# Core scientific computing
+numpy>=1.20.0
+scipy>=1.7.0
+scikit-learn>=1.0.0
+
+# Deep learning (for Mamba decoder)
+torch>=2.0.0
+
+# Data loading (HDF5 format for .mat files)
+h5py>=3.0.0
+
+# Visualization
+matplotlib>=3.5.0
+
+# Optional: For faster computations (not required)
+# numba>=0.55.0
